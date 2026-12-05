@@ -1,0 +1,67 @@
+Write Moral Story JSON
+Claim offer
+You said:
+You are a writer for short vertical story videos (9:16). Write a story about: a short story with a good moral. Language of the dialogue: English. The video has exactly 5 scenes, each scene is one 8-second clip, so keep dialogue to at most 15 words per scene. Use at most 3 characters and describe each character's look in one fixed sentence so they look the same in every scene. Reply with ONLY one JSON object and nothing else, in this exact shape: {"title": "...", "description": "...", "tags": ["..."], "characters": [{"name": "...", "look": "..."}], "scenes": [{"n": 1, "image_prompt": "...", "video_prompt": "...", "dialogue": "..."}]}. image_prompt describes the still image for the scene, video_prompt describes the motion and camera, and dialogue is what is spoken. Repeat the character looks inside each prompt.
+ChatGPT said:
+
+{
+"title": "The Little Seed of Kindness",
+"description": "A heartwarming short story about a little girl who discovers that even the smallest act of kindness can make a big difference.",
+"tags": ["Moral Story", "Kindness", "Helping Others", "Life Lessons", "Kids Story", "Short Story", "9:16"],
+"characters": [
+{
+"name": "Mia",
+"look": "A cute 8-year-old girl with big brown eyes, short black hair, a yellow dress, and red shoes."
+},
+{
+"name": "Grandpa",
+"look": "A kind old man with silver hair, a white moustache, round glasses, a green shirt, and brown trousers."
+},
+{
+"name": "Little Bird",
+"look": "A tiny blue bird with soft blue feathers, a yellow beak, and small shiny black eyes."
+}
+],
+"scenes": [
+{
+"n": 1,
+"image_prompt": "Vertical 9:16 colorful 3D animated cartoon scene. Mia, a cute 8-year-old girl with big brown eyes, short black hair, a yellow dress, and red shoes, walks through a beautiful village garden. She notices a tiny blue bird with soft blue feathers, a yellow beak, and small shiny black eyes sitting helplessly under a tree. Grandpa, a kind old man with silver hair, a white moustache, round glasses, a green shirt, and brown trousers, is gardening in the background. Bright sunny morning, cinematic children's animation.",
+"video_prompt": "Mia walks happily through the garden. Suddenly, she hears a tiny chirping sound. The camera slowly moves toward the little bird sitting helplessly under the tree. Mia stops and looks concerned. Smooth camera movement, expressive character animation.",
+"dialogue": "Oh! Little bird, are you hurt? Don't worry, I'll help you!"
+},
+{
+"n": 2,
+"image_prompt": "Vertical 9:16 colorful 3D animated cartoon scene. Mia, a cute 8-year-old girl with big brown eyes, short black hair, a yellow dress, and red shoes, gently approaches the tiny blue bird with soft blue feathers, a yellow beak, and small shiny black eyes. Grandpa, a kind old man with silver hair, a white moustache, round glasses, a green shirt, and brown trousers, watches from nearby. Beautiful green garden, warm sunlight, emotional expressions.",
+"video_prompt": "Mia carefully kneels down and offers the bird some water in her cupped hands. The bird slowly drinks. Grandpa walks closer and smiles proudly. Camera focuses on Mia's gentle expression and the bird.",
+"dialogue": "You're safe now, little friend. A little kindness can save a life!"
+},
+{
+"n": 3,
+"image_prompt": "Vertical 9:16 colorful 3D animated cartoon scene. Mia, a cute 8-year-old girl with big brown eyes, short black hair, a yellow dress, and red shoes, gently places the tiny blue bird with soft blue feathers, a yellow beak, and small shiny black eyes inside a small safe nest. Grandpa, a kind old man with silver hair, a white moustache, round glasses, a green shirt, and brown trousers, stands beside her holding a small basket. Beautiful tree branches and colorful flowers.",
+"video_prompt": "Mia gently places the bird in a soft nest. Grandpa gives her a warm smile and nods approvingly. The bird flaps its wings slightly. Camera slowly pans from Grandpa to Mia and the bird.",
+"dialogue": "Grandpa, I just wanted to help. It looked so lonely and scared!"
+},
+{
+"n": 4,
+"image_prompt": "Vertical 9:16 colorful 3D animated cartoon scene. Mia, a cute 8-year-old girl with big brown eyes, short black hair, a yellow dress, and red shoes, stands happily as the tiny blue bird with soft blue feathers, a yellow beak, and small shiny black eyes flies around her. Grandpa, a kind old man with silver hair, a white moustache, round glasses, a green shirt, and brown trousers, smiles proudly. Bright blue sky, golden sunlight, joyful atmosphere.",
+"video_prompt": "The little bird spreads its wings and flies from the nest. It circles around Mia happily before landing gently on her shoulder. Mia laughs with excitement while Grandpa claps. Camera follows the bird smoothly.",
+"dialogue": "Look, Grandpa! It's flying! Helping someone feels wonderful!"
+},
+{
+"n": 5,
+"image_prompt": "Vertical 9:16 colorful 3D animated cartoon ending scene. Mia, a cute 8-year-old girl with big brown eyes, short black hair, a yellow dress, and red shoes, waves goodbye to the tiny blue bird with soft blue feathers, a yellow beak, and small shiny black eyes. Grandpa, a kind old man with silver hair, a white moustache, round glasses, a green shirt, and brown trousers, stands beside her with a loving smile. The bird flies toward a beautiful sunset over the village garden. Heartwarming cinematic lighting.",
+"video_prompt": "The bird flies happily into the golden sunset. Mia waves goodbye while Grandpa gently places his hand on her shoulder. The camera slowly zooms out, revealing the beautiful garden. End with a peaceful, heartwarming shot.",
+"dialogue": "Always remember, kindness costs nothing, but it can mean everything!"
+}
+]
+}
+
+You're using the free version of ChatGPT. Upgrade for advanced models, better memory, and higher-quality image creation.
+Upgrade to Plus
+ChatGPT can make mistakes. Check important info.
+Latest response
+
+
+
+
+Think

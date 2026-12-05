@@ -1,0 +1,5 @@
+file 'C:/Users/Sravanthi/Desktop/ai automation/canva videos/2026-11-29/voice_work/part_01.wav'
+file 'C:/Users/Sravanthi/Desktop/ai automation/canva videos/2026-11-29/voice_work/part_02.wav'
+file 'C:/Users/Sravanthi/Desktop/ai automation/canva videos/2026-11-29/voice_work/part_03.wav'
+file 'C:/Users/Sravanthi/Desktop/ai automation/canva videos/2026-11-29/voice_work/part_04.wav'
+file 'C:/Users/Sravanthi/Desktop/ai automation/canva videos/2026-11-29/voice_work/part_05.wav'

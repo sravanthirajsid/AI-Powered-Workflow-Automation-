@@ -1,0 +1,8 @@
+# One story topic per line. The agent uses the next unused line each day.
+# Lines starting with # are ignored. When this list runs out, ChatGPT invents new topics.
+a crow who learns to share
+a poor little rabbit who helps a lost child
+a grandfather and his grandson planting a mango tree
+a small ant who saves a sleeping lion
+a clever fox who learns that honesty is better than tricks
+a village girl and a talking parrot who find a lost treasure of kindness

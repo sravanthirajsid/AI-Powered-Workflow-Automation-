@@ -1,0 +1,5 @@
+file 'C:/Users/Sravanthi/Desktop/ai automation/videos download/slideshow_work/clip_01.mp4'
+file 'C:/Users/Sravanthi/Desktop/ai automation/videos download/slideshow_work/clip_02.mp4'
+file 'C:/Users/Sravanthi/Desktop/ai automation/videos download/slideshow_work/clip_03.mp4'
+file 'C:/Users/Sravanthi/Desktop/ai automation/videos download/slideshow_work/clip_04.mp4'
+file 'C:/Users/Sravanthi/Desktop/ai automation/videos download/slideshow_work/clip_05.mp4'

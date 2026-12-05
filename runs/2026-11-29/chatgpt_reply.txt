@@ -1,0 +1,61 @@
+Write Moral Story
+Claim offer
+You said:
+You are a writer for short vertical story videos (9:16). Write a story about: a short story with a good moral. Language of the dialogue: English. The video has exactly 5 scenes, each scene is one 8-second clip, so keep dialogue to at most 15 words per scene. Use at most 3 characters and describe each character's look in one fixed sentence so they look the same in every scene. Reply with ONLY one JSON object and nothing else, in this exact shape: {"title": "...", "description": "...", "tags": ["..."], "characters": [{"name": "...", "look": "..."}], "scenes": [{"n": 1, "image_prompt": "...", "video_prompt": "...", "dialogue": "..."}]}. image_prompt describes the still image for the scene, video_prompt describes the motion and camera, and dialogue is what is spoken. Repeat the character looks inside each prompt.
+ChatGPT said:
+
+{
+"title": "The Little Seed of Kindness",
+"description": "A heartwarming story about a little rabbit who discovers that even the smallest act of kindness can make a big difference.",
+"tags": ["moral story", "kindness", "sharing", "good habits", "kids story", "bedtime story", "animated story"],
+"characters": [
+{
+"name": "Benny",
+"look": "A small cute white rabbit with big blue eyes, long pink ears, a tiny pink nose, and a yellow scarf."
+},
+{
+"name": "Milo",
+"look": "A small friendly brown squirrel with round black eyes, fluffy tail, tiny paws, and a green vest."
+}
+],
+"scenes": [
+{
+"n": 1,
+"image_prompt": "Vertical 9:16 colorful 3D animated children's story scene. Benny, a small cute white rabbit with big blue eyes, long pink ears, a tiny pink nose, and a yellow scarf, stands beside a beautiful garden holding a little basket of carrots. Milo, a small friendly brown squirrel with round black eyes, fluffy tail, tiny paws, and a green vest, watches from behind a tree. Bright sunny morning, magical forest, adorable characters, cinematic lighting.",
+"video_prompt": "Benny happily walks through the garden carrying his basket of carrots. The camera slowly follows him and reveals Milo watching from behind a tree. Gentle birds chirp in the background.",
+"dialogue": "What a beautiful day! I have so many delicious carrots!"
+},
+{
+"n": 2,
+"image_prompt": "Vertical 9:16 colorful 3D animated children's story scene. Benny, a small cute white rabbit with big blue eyes, long pink ears, a tiny pink nose, and a yellow scarf, notices Milo, a small friendly brown squirrel with round black eyes, fluffy tail, tiny paws, and a green vest, sitting sadly under a tree with an empty basket. Beautiful green forest background, expressive emotional faces.",
+"video_prompt": "Milo looks sadly into his empty basket. Benny stops walking, turns toward Milo, and gently approaches him. The camera moves closer to show their expressions.",
+"dialogue": "Why are you sad, Milo? Don't you have any food?"
+},
+{
+"n": 3,
+"image_prompt": "Vertical 9:16 colorful 3D animated children's story scene. Benny, a small cute white rabbit with big blue eyes, long pink ears, a tiny pink nose, and a yellow scarf, offers several bright orange carrots to Milo, a small friendly brown squirrel with round black eyes, fluffy tail, tiny paws, and a green vest. Both characters stand beneath a large green tree in a sunny forest.",
+"video_prompt": "Benny gently takes carrots from his basket and places them into Milo's empty basket. Milo looks surprised and slowly smiles. The camera focuses on their friendly expressions.",
+"dialogue": "Here, take some of my carrots. Friends should help each other!"
+},
+{
+"n": 4,
+"image_prompt": "Vertical 9:16 colorful 3D animated children's story scene. Benny, a small cute white rabbit with big blue eyes, long pink ears, a tiny pink nose, and a yellow scarf, and Milo, a small friendly brown squirrel with round black eyes, fluffy tail, tiny paws, and a green vest, happily plant small seeds together in a garden. Both characters smile while watering the soil. Colorful flowers and butterflies surround them.",
+"video_prompt": "Benny and Milo work together, digging small holes, planting seeds, and watering the garden. The camera smoothly circles around them as they laugh and enjoy working together.",
+"dialogue": "Let's plant more carrots together and share them with everyone!"
+},
+{
+"n": 5,
+"image_prompt": "Vertical 9:16 colorful 3D animated children's story scene. Benny, a small cute white rabbit with big blue eyes, long pink ears, a tiny pink nose, and a yellow scarf, stands happily beside Milo, a small friendly brown squirrel with round black eyes, fluffy tail, tiny paws, and a green vest. They stand in front of a beautiful garden filled with fresh carrots and colorful flowers, sharing food and smiling under a golden sunset.",
+"video_prompt": "The camera slowly zooms out as Benny and Milo happily share carrots beside their flourishing garden. Butterflies fly around them and the warm sunset fills the scene. End with both characters waving toward the camera.",
+"dialogue": "A little kindness can make the whole world happier!"
+}
+]
+}
+
+ChatGPT can make mistakes. Check important info.
+Latest response
+
+
+
+
+Think

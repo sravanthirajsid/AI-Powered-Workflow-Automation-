@@ -1,0 +1,26 @@
+{"tag": "BUTTON", "role": null, "aria": "Home", "placeholder": null, "text": "home"}
+{"tag": "INPUT", "role": null, "aria": "Editable text", "placeholder": "", "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "More options for the project", "placeholder": null, "text": "more_vert"}
+{"tag": "BUTTON", "role": null, "aria": "Search", "placeholder": null, "text": "search"}
+{"tag": "INPUT", "role": null, "aria": "Search", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Filtering and sorting options", "placeholder": null, "text": "filter_list"}
+{"tag": "BUTTON", "role": null, "aria": "Add media menu", "placeholder": null, "text": "add"}
+{"tag": "BUTTON", "role": null, "aria": "Product help", "placeholder": null, "text": "help"}
+{"tag": "BUTTON", "role": null, "aria": "Settings", "placeholder": null, "text": "settings_2"}
+{"tag": "BUTTON", "role": null, "aria": "More options", "placeholder": null, "text": "more_vert"}
+{"tag": "DIV", "role": "button", "aria": "Account details", "placeholder": null, "text": ""}
+{"tag": "A", "role": "button", "aria": "Google Account: Sravanthi Vallapu  \n(sravanthivallapu94@gmail.com)", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "dashboard\nAll media"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "accessibility_new\nCharacters"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "movie\nScenes"}
+{"tag": "BUTTON", "role": null, "aria": "Create collection", "placeholder": null, "text": "add"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "left_panel_close\nCollapse"}
+{"tag": "BUTTON", "role": null, "aria": "Open session history", "placeholder": null, "text": "forum"}
+{"tag": "BUTTON", "role": null, "aria": "Agent settings", "placeholder": null, "text": "settings_2"}
+{"tag": "BUTTON", "role": null, "aria": "Close", "placeholder": null, "text": "right_panel_close"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "How do I get started?"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "Teach me about what you can do"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "Learn about generation costs"}
+{"tag": "DIV", "role": "textbox", "aria": "What do you want to create?", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Add ingredients to the prompt box", "placeholder": null, "text": "add"}
+{"tag": "BUTTON", "role": null, "aria": "Start generation", "placeholder": null, "text": "arrow_forward"}

@@ -1,0 +1,30 @@
+{"tag": "BUTTON", "role": "button", "aria": null, "placeholder": null, "text": "Design"}
+{"tag": "BUTTON", "role": "button", "aria": null, "placeholder": null, "text": "Product"}
+{"tag": "BUTTON", "role": "button", "aria": null, "placeholder": null, "text": "Plans"}
+{"tag": "BUTTON", "role": "button", "aria": null, "placeholder": null, "text": "Business"}
+{"tag": "BUTTON", "role": "button", "aria": null, "placeholder": null, "text": "Education"}
+{"tag": "BUTTON", "role": "button", "aria": null, "placeholder": null, "text": "Help"}
+{"tag": "BUTTON", "role": "button", "aria": null, "placeholder": null, "text": "More account options"}
+{"tag": "BUTTON", "role": null, "aria": "Play", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "Launch Canva"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "Access the AI video generator"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "Create AI video"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "Customize your AI-generated video"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "Present, download, or share"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "What is an AI video generator?"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "What is the best AI video generator?"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "What is the output of my AI video?"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "Is Canva’s AI Video generator free?"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "Can I use the videos for commercial purposes?"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "How are you moderating Canva AI and ensuring safe use?"}
+{"tag": "BUTTON", "role": "tab", "aria": null, "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": "tab", "aria": null, "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": "tab", "aria": null, "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": "tab", "aria": null, "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": "tab", "aria": null, "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "English (US)"}

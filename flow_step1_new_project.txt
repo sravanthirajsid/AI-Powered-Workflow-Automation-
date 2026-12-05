@@ -1,0 +1,23 @@
+{"tag": "BUTTON", "role": null, "aria": "Home", "placeholder": null, "text": "home"}
+{"tag": "INPUT", "role": null, "aria": "Editable text", "placeholder": "", "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "More options for the project", "placeholder": null, "text": "more_vert"}
+{"tag": "BUTTON", "role": null, "aria": "Search", "placeholder": null, "text": "search"}
+{"tag": "INPUT", "role": null, "aria": "Search", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Filtering and sorting options", "placeholder": null, "text": "filter_list"}
+{"tag": "BUTTON", "role": null, "aria": "Add media menu", "placeholder": null, "text": "add"}
+{"tag": "BUTTON", "role": null, "aria": "Product help", "placeholder": null, "text": "help"}
+{"tag": "BUTTON", "role": null, "aria": "Settings", "placeholder": null, "text": "settings_2"}
+{"tag": "BUTTON", "role": null, "aria": "More options", "placeholder": null, "text": "more_vert"}
+{"tag": "DIV", "role": "button", "aria": "Account details", "placeholder": null, "text": ""}
+{"tag": "A", "role": "button", "aria": "Google Account: Sravanthi Vallapu  \n(sravanthivallapu94@gmail.com)", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "dashboard\nAll media"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "accessibility_new\nCharacters"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "movie\nScenes"}
+{"tag": "BUTTON", "role": null, "aria": "Create collection", "placeholder": null, "text": "add"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "left_panel_close\nCollapse"}
+{"tag": "BUTTON", "role": null, "aria": "Use side panel", "placeholder": null, "text": "right_panel_open\nUse side panel"}
+{"tag": "DIV", "role": "textbox", "aria": "Describe your goal", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Add ingredients to the prompt box", "placeholder": null, "text": "add"}
+{"tag": "BUTTON", "role": null, "aria": "Agent settings", "placeholder": null, "text": "settings_2"}
+{"tag": "BUTTON", "role": null, "aria": "Flow agent", "placeholder": null, "text": "spark"}
+{"tag": "BUTTON", "role": null, "aria": "Start generation", "placeholder": null, "text": "arrow_forward"}

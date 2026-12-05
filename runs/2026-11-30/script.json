@@ -1,0 +1,48 @@
+{
+  "title": "The Crow Who Learned to Share",
+  "description": "A greedy crow discovers that sharing food brings happiness and friendship.",
+  "tags": [
+    "crow story",
+    "sharing",
+    "moral story",
+    "kids story",
+    "kindness",
+    "3D animation"
+  ],
+  "characters": [
+    {
+      "name": "Crow",
+      "look": "A cute black crow with shiny feathers, a small yellow beak, big expressive eyes, and a tiny red scarf."
+    },
+    {
+      "name": "Rabbit",
+      "look": "A cute little white rabbit with long pink ears, big brown eyes, and a green shirt."
+    }
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "image_prompt": "3D animated, warm colours, Indian village setting. A cute black crow with shiny feathers, a small yellow beak, big expressive eyes, and a tiny red scarf sits on a tree branch holding a delicious golden mango. A cute little white rabbit with long pink ears, big brown eyes, and a green shirt watches hungrily from below.",
+      "video_prompt": "The crow happily holds the mango. The camera slowly zooms toward the rabbit looking hungry.",
+      "dialogue": "Rabbit: Please share!"
+    },
+    {
+      "n": 2,
+      "image_prompt": "3D animated, warm colours, Indian village setting. A cute black crow with shiny feathers, a small yellow beak, big expressive eyes, and a tiny red scarf hugs the golden mango protectively. A cute little white rabbit with long pink ears, big brown eyes, and a green shirt looks disappointed.",
+      "video_prompt": "The crow turns away and shakes its head. The camera quickly moves closer to the rabbit's sad face.",
+      "dialogue": "Crow: Mine alone!"
+    },
+    {
+      "n": 3,
+      "image_prompt": "3D animated, warm colours, Indian village setting. A cute black crow with shiny feathers, a small yellow beak, big expressive eyes, and a tiny red scarf breaks the golden mango into two pieces. A cute little white rabbit with long pink ears, big brown eyes, and a green shirt smiles excitedly.",
+      "video_prompt": "The crow offers half the mango to the rabbit. The camera gently pans between their smiling faces.",
+      "dialogue": "Crow: Let's share!"
+    },
+    {
+      "n": 4,
+      "image_prompt": "3D animated, warm colours, Indian village setting. A cute black crow with shiny feathers, a small yellow beak, big expressive eyes, and a tiny red scarf happily eats mango beside a cute little white rabbit with long pink ears, big brown eyes, and a green shirt. Both friends smile under a beautiful village tree.",
+      "video_prompt": "Both friends happily eat together and wave. The camera slowly pulls back to reveal the sunny village.",
+      "dialogue": "Rabbit: Sharing is caring!"
+    }
+  ]
+}

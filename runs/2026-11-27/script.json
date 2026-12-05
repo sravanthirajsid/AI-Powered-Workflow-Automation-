@@ -1,0 +1,59 @@
+{
+  "title": "The Crow Who Learned to Share",
+  "description": "A greedy little crow discovers that sharing brings more happiness than keeping everything for himself. A heartwarming story about kindness and friendship.",
+  "tags": [
+    "crow story",
+    "sharing is caring",
+    "kids stories",
+    "moral story",
+    "friendship",
+    "kindness",
+    "animated story"
+  ],
+  "characters": [
+    {
+      "name": "Coco the Crow",
+      "look": "A small, cute black crow with shiny feathers, a bright yellow beak, big expressive eyes, and tiny orange feet."
+    },
+    {
+      "name": "Bunny",
+      "look": "A small, adorable white rabbit with long pink ears, big brown eyes, a fluffy tail, and a blue bow around its neck."
+    },
+    {
+      "name": "Sparrow",
+      "look": "A tiny light-brown sparrow with a cream-colored belly, little black eyes, a short orange beak, and delicate wings."
+    }
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "image_prompt": "Vertical 9:16 colorful 3D animated children's story. Coco the Crow, a small, cute black crow with shiny feathers, a bright yellow beak, big expressive eyes, and tiny orange feet, sits on a tree branch holding a delicious red berry in his beak. Beautiful sunny forest background, vibrant colors, cinematic children's animation.",
+      "video_prompt": "Coco the Crow, a small, cute black crow with shiny feathers, a bright yellow beak, big expressive eyes, and tiny orange feet, happily finds a red berry and grabs it. Camera slowly zooms toward his excited face.",
+      "dialogue": "Wow! What a delicious berry! This is all mine!"
+    },
+    {
+      "n": 2,
+      "image_prompt": "Vertical 9:16 colorful 3D animated children's story. Coco the Crow, a small, cute black crow with shiny feathers, a bright yellow beak, big expressive eyes, and tiny orange feet, stands beside Bunny, a small, adorable white rabbit with long pink ears, big brown eyes, a fluffy tail, and a blue bow around its neck. Bunny looks hungry and asks for a berry. Beautiful green forest.",
+      "video_prompt": "Bunny, a small, adorable white rabbit with long pink ears, big brown eyes, a fluffy tail, and a blue bow around its neck, approaches Coco the Crow, a small, cute black crow with shiny feathers, a bright yellow beak, big expressive eyes, and tiny orange feet. Bunny looks at the berry hopefully. Camera pans between their faces.",
+      "dialogue": "Bunny: Coco, could you share a little berry with me?"
+    },
+    {
+      "n": 3,
+      "image_prompt": "Vertical 9:16 colorful 3D animated children's story. Coco the Crow, a small, cute black crow with shiny feathers, a bright yellow beak, big expressive eyes, and tiny orange feet, turns away protectively with his berry. Bunny, a small, adorable white rabbit with long pink ears, big brown eyes, a fluffy tail, and a blue bow around its neck, looks disappointed. A tiny light-brown sparrow with a cream-colored belly, little black eyes, a short orange beak, and delicate wings watches from a nearby branch.",
+      "video_prompt": "Coco the Crow, a small, cute black crow with shiny feathers, a bright yellow beak, big expressive eyes, and tiny orange feet, shakes his head and hides the berry. Bunny, a small, adorable white rabbit with long pink ears, big brown eyes, a fluffy tail, and a blue bow around its neck, sadly walks away. Sparrow, a tiny light-brown sparrow with a cream-colored belly, little black eyes, a short orange beak, and delicate wings, watches quietly. Camera follows Bunny.",
+      "dialogue": "Coco: No! I found it, so I won't share!"
+    },
+    {
+      "n": 4,
+      "image_prompt": "Vertical 9:16 colorful 3D animated children's story. Coco the Crow, a small, cute black crow with shiny feathers, a bright yellow beak, big expressive eyes, and tiny orange feet, watches Bunny, a small, adorable white rabbit with long pink ears, big brown eyes, a fluffy tail, and a blue bow around its neck, and Sparrow, a tiny light-brown sparrow with a cream-colored belly, little black eyes, a short orange beak, and delicate wings, sharing some fresh fruits happily. Coco looks thoughtful and slightly regretful.",
+      "video_prompt": "Sparrow, a tiny light-brown sparrow with a cream-colored belly, little black eyes, a short orange beak, and delicate wings, shares a fruit with Bunny, a small, adorable white rabbit with long pink ears, big brown eyes, a fluffy tail, and a blue bow around its neck. Coco the Crow, a small, cute black crow with shiny feathers, a bright yellow beak, big expressive eyes, and tiny orange feet, watches them smiling together. Camera slowly moves toward Coco as he realizes sharing feels good.",
+      "dialogue": "Coco: Maybe sharing makes everyone happier!"
+    },
+    {
+      "n": 5,
+      "image_prompt": "Vertical 9:16 colorful 3D animated children's story. Coco the Crow, a small, cute black crow with shiny feathers, a bright yellow beak, big expressive eyes, and tiny orange feet, happily shares his red berry with Bunny, a small, adorable white rabbit with long pink ears, big brown eyes, a fluffy tail, and a blue bow around its neck, and Sparrow, a tiny light-brown sparrow with a cream-colored belly, little black eyes, a short orange beak, and delicate wings. All three friends smile together under a beautiful sunny tree, warm magical lighting, joyful ending.",
+      "video_prompt": "Coco the Crow, a small, cute black crow with shiny feathers, a bright yellow beak, big expressive eyes, and tiny orange feet, breaks his berry into pieces and shares it with Bunny, a small, adorable white rabbit with long pink ears, big brown eyes, a fluffy tail, and a blue bow around its neck, and Sparrow, a tiny light-brown sparrow with a cream-colored belly, little black eyes, a short orange beak, and delicate wings. They happily eat together. Camera slowly zooms out to reveal the beautiful forest. End with all three smiling.",
+      "dialogue": "Coco: Sharing makes friendship sweeter! Let's always share!"
+    }
+  ]
+}

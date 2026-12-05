@@ -1,0 +1,24 @@
+{"tag": "BUTTON", "role": null, "aria": "Toggle side navigation", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Create a design", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Unpin Canva AI", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "More", "placeholder": null, "text": "More"}
+{"tag": "BUTTON", "role": null, "aria": "1 unread notification", "placeholder": null, "text": "1"}
+{"tag": "BUTTON", "role": "button", "aria": null, "placeholder": null, "text": "More account and team options"}
+{"tag": "BUTTON", "role": "tab", "aria": "Video Style Suggestions", "placeholder": null, "text": "Video Style Suggestions"}
+{"tag": "BUTTON", "role": "button", "aria": "More options for Video Style Suggestions", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Close tab - Video Style Suggestions", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": "tab", "aria": "Video Ideas Generator", "placeholder": null, "text": "Video Ideas Generator"}
+{"tag": "BUTTON", "role": "button", "aria": "More options for Video Ideas Generator", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Close tab - Video Ideas Generator", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "New chat", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Copy", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Copy", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": "radio", "aria": "Helpful", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": "radio", "aria": "Unhelpful", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "About Canva AI", "placeholder": null, "text": ""}
+{"tag": "TEXTAREA", "role": null, "aria": "Message Canva AI", "placeholder": "What task should we complete next?", "text": ""}
+{"tag": "TEXTAREA", "role": null, "aria": null, "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Add something to your request", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Chat using voice", "placeholder": null, "text": ""}

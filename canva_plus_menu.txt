@@ -1,0 +1,54 @@
+{"tag": "BUTTON", "role": null, "aria": "Toggle side navigation", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Create a design", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Unpin Canva AI", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "More", "placeholder": null, "text": "More"}
+{"tag": "BUTTON", "role": null, "aria": "1 unread notification", "placeholder": null, "text": "1"}
+{"tag": "BUTTON", "role": "button", "aria": null, "placeholder": null, "text": "More account and team options"}
+{"tag": "BUTTON", "role": "tab", "aria": "Video Style Suggestions", "placeholder": null, "text": "Video Style Suggestions"}
+{"tag": "BUTTON", "role": "button", "aria": "More options for Video Style Suggestions", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Close tab - Video Style Suggestions", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": "tab", "aria": "Video Ideas Generator", "placeholder": null, "text": "Video Ideas Generator"}
+{"tag": "BUTTON", "role": "button", "aria": "More options for Video Ideas Generator", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Close tab - Video Ideas Generator", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": "tab", "aria": "Video ideas to choose from", "placeholder": null, "text": "Video ideas to choose from"}
+{"tag": "BUTTON", "role": "button", "aria": "More options for Video ideas to choose from", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Close tab - Video ideas to choose from", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": "tab", "aria": "Video Ideas and Style Suggestions", "placeholder": null, "text": "Video Ideas and Style Suggestions"}
+{"tag": "BUTTON", "role": "button", "aria": "More options for Video Ideas and Style Suggestions", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Close tab - Video Ideas and Style Suggestions", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": "tab", "aria": "Video Idea Starter Questions", "placeholder": null, "text": "Video Idea Starter Questions"}
+{"tag": "BUTTON", "role": "button", "aria": "More options for Video Idea Starter Questions", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Close tab - Video Idea Starter Questions", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": "tab", "aria": "Video Ideas Starter Questions", "placeholder": null, "text": "Video Ideas Starter Questions"}
+{"tag": "BUTTON", "role": "button", "aria": "More options for Video Ideas Starter Questions", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Close tab - Video Ideas Starter Questions", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": "tab", "aria": "Video Ideas to Generate", "placeholder": null, "text": "Video Ideas to Generate"}
+{"tag": "BUTTON", "role": "button", "aria": "More options for Video Ideas to Generate", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Close tab - Video Ideas to Generate", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": "tab", "aria": "Video Idea Suggestions", "placeholder": null, "text": "Video Idea Suggestions"}
+{"tag": "BUTTON", "role": "button", "aria": "More options for Video Idea Suggestions", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Close tab - Video Idea Suggestions", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": "tab", "aria": "Video Idea Starter Questions", "placeholder": null, "text": "Video Idea Starter Questions"}
+{"tag": "BUTTON", "role": "button", "aria": "More options for Video Idea Starter Questions", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Close tab - Video Idea Starter Questions", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": "tab", "aria": "Video Type Generator Ideas", "placeholder": null, "text": "Video Type Generator Ideas"}
+{"tag": "BUTTON", "role": "button", "aria": "More options for Video Type Generator Ideas", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Close tab - Video Type Generator Ideas", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": "tab", "aria": "Video Ideas Starter Questions", "placeholder": null, "text": "Video Ideas Starter Questions"}
+{"tag": "BUTTON", "role": "button", "aria": "More options for Video Ideas Starter Questions", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Close tab - Video Ideas Starter Questions", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": "tab", "aria": "Video Ideas Starter Questions", "placeholder": null, "text": "Video Ideas Starter Questions"}
+{"tag": "BUTTON", "role": "button", "aria": "More options for Video Ideas Starter Questions", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Close tab - Video Ideas Starter Questions", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "New chat", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Copy", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Copy", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": "radio", "aria": "Helpful", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": "radio", "aria": "Unhelpful", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "About Canva AI", "placeholder": null, "text": ""}
+{"tag": "TEXTAREA", "role": null, "aria": "Message Canva AI", "placeholder": "What task should we complete next?", "text": ""}
+{"tag": "TEXTAREA", "role": null, "aria": null, "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Add something to your request", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Chat using voice", "placeholder": null, "text": ""}

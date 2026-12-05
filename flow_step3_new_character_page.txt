@@ -1,0 +1,16 @@
+{"tag": "BUTTON", "role": null, "aria": "Go back", "placeholder": null, "text": "arrow_back"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "Done"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "The Eccentric\nUnforgettable quirky humans. Magnetic scene-st"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "The Professional\nClean cut, well spoken, competent"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "The Wildcard\nBeyond human, anything can be a character, righ"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "The Familiar\nGrounded and authentic, a relatable anchor for "}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "The Wicked\nPowerful antagonistic figures that command the sc"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "The Fantastical\nEthereal, dreamlike beings fusing the human "}
+{"tag": "DIV", "role": "textbox", "aria": "Describe your character…", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Add ingredients to the prompt box", "placeholder": null, "text": "add"}
+{"tag": "BUTTON", "role": null, "aria": "Format", "placeholder": null, "text": "personal_recommendations\nFormat"}
+{"tag": "BUTTON", "role": null, "aria": "Select model family", "placeholder": null, "text": "🍌 Nano Banana 2.1\narrow_drop_down"}
+{"tag": "BUTTON", "role": null, "aria": "Start generation", "placeholder": null, "text": "arrow_forward"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "upload\nUpload"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "add\nAdd from project"}
+{"tag": "A", "role": "button", "aria": "Google Account: Sravanthi Vallapu  \n(sravanthivallapu94@gmail.com)", "placeholder": null, "text": ""}

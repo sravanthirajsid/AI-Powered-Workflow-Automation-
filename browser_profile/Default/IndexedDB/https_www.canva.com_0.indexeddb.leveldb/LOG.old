@@ -1,0 +1,12 @@
+2026/11/30-14:55:00.315 653c Reusing MANIFEST C:\Users\Sravanthi\Desktop\ai automation\browser_profile\Default\IndexedDB\https_www.canva.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/30-14:55:00.316 653c Recovering log #114
+2026/11/30-14:55:00.383 653c Reusing old log C:\Users\Sravanthi\Desktop\ai automation\browser_profile\Default\IndexedDB\https_www.canva.com_0.indexeddb.leveldb/000114.log 
+2026/11/30-14:55:47.137 653c Level-0 table #119: started
+2026/11/30-14:55:47.185 653c Level-0 table #119: 1871766 bytes OK
+2026/11/30-14:55:47.187 653c Delete type=0 #114
+2026/11/30-14:55:49.064 6340 Compacting 1@1 + 1@2 files
+2026/11/30-14:55:49.090 6340 Generated table #120@1: 3827 keys, 217638 bytes
+2026/11/30-14:55:49.090 6340 Compacted 1@1 + 1@2 files => 217638 bytes
+2026/11/30-14:55:49.091 6340 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/11/30-14:55:49.092 6340 Delete type=2 #116
+2026/11/30-14:55:49.092 6340 Delete type=2 #119

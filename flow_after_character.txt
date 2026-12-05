@@ -1,0 +1,27 @@
+{"tag": "BUTTON", "role": null, "aria": "Go back", "placeholder": null, "text": "arrow_back"}
+{"tag": "INPUT", "role": null, "aria": "Editable text", "placeholder": "Untitled character", "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Favourite", "placeholder": null, "text": "favorite"}
+{"tag": "BUTTON", "role": null, "aria": "Move to bin", "placeholder": null, "text": "delete"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "history\nHide history"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "Done"}
+{"tag": "INPUT", "role": null, "aria": "Character name", "placeholder": "Character name", "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Edit name", "placeholder": null, "text": "edit"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "voice_selection\nSelect a voice"}
+{"tag": "TEXTAREA", "role": null, "aria": "Character personality", "placeholder": "Describe how your character acts…", "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Download image", "placeholder": null, "text": "download"}
+{"tag": "BUTTON", "role": null, "aria": "Delete image", "placeholder": null, "text": "delete"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "replay\nReroll"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "text_analysis\nTry again"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "Portrait"}
+{"tag": "BUTTON", "role": null, "aria": null, "placeholder": null, "text": "accessibility_new\nCreate body"}
+{"tag": "DIV", "role": "textbox", "aria": "What do you want to change?", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Add ingredients to the prompt box", "placeholder": null, "text": "add"}
+{"tag": "BUTTON", "role": null, "aria": "Format", "placeholder": null, "text": "personal_recommendations\nFormat"}
+{"tag": "BUTTON", "role": null, "aria": "Select model family", "placeholder": null, "text": "🍌 Nano Banana 2.1\narrow_drop_down"}
+{"tag": "BUTTON", "role": null, "aria": "Start generation", "placeholder": null, "text": "arrow_forward"}
+{"tag": "BUTTON", "role": null, "aria": "Save to projects", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Download", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Flag output", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Reuse prompt", "placeholder": null, "text": ""}
+{"tag": "BUTTON", "role": null, "aria": "Reuse prompt", "placeholder": null, "text": "keyboard_return"}
+{"tag": "A", "role": "button", "aria": "Google Account: Sravanthi Vallapu  \n(sravanthivallapu94@gmail.com)", "placeholder": null, "text": ""}
